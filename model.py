@@ -21,3 +21,9 @@ class Model:
         predictions = self.model.predict(self.X_test)
         accuracy = accuracy_score(self.y_test, predictions)
         return accuracy
+    
+if __name__ == "__main__":
+    model = Model('data.csv')
+    model.train()
+    accuracy = model.evaluate()
+    print(f'Model Accuracy: {accuracy}')
