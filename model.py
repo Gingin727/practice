@@ -27,3 +27,7 @@ if __name__ == "__main__":
     model.train()
     accuracy = model.evaluate()
     print(f'Model Accuracy: {accuracy}')
+
+# --- IGNORE ---
+# This is a sample model implementation for demonstration purposes.
+# It includes data loading, training, and evaluation functionalities.
